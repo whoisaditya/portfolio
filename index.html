@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aditya Mitra — Backend Engineer</title>
+  <meta name="description" content="Aditya Mitra is a backend engineer at IDFC FIRST Bank building reliable, observable distributed systems with Java, Spring Boot, Kafka and Redis." />
+  <meta property="og:title" content="Aditya Mitra — Backend Engineer" />
+  <meta property="og:description" content="Building reliable, observable distributed systems in fintech." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23121311'/><text x='50%' y='56%' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='%23f4f1ea'>A</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Aditya Mitra, home">am<span>.</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav__links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="nav__resume" href="assets/Aditya-Mitra-Resume.pdf" download>Resume</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap" id="top">
+      <div class="hero__grid">
+        <div>
+          <p class="eyebrow reveal"><span class="status-dot" aria-hidden="true"></span>Backend Developer · IDFC FIRST Bank · Bengaluru</p>
+          <h1 class="hero__title reveal">
+            Aditya Mitra builds <em>backend systems</em> that money moves through.
+          </h1>
+          <p class="hero__lede reveal">
+            For 2+ years I’ve designed, shipped and run production microservices for IDFC FIRST’s
+            wholesale banking platform, using Java, Spring Boot, Kafka and Redis. I own them end to end,
+            from the first design doc to fixing outages under pressure.
+          </p>
+          <div class="hero__cta reveal">
+            <a class="btn btn--solid" href="#contact">Get in touch</a>
+            <a class="btn" href="assets/Aditya-Mitra-Resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure class="portrait reveal">
+          <img src="assets/aditya.jpg" width="640" height="640" alt="Aditya Mitra on the rocks by the Bandra–Worli Sea Link in Mumbai" />
+          <figcaption>Bandra–Worli Sea Link, Mumbai</figcaption>
+        </figure>
+      </div>
+
+      <div class="hero__panel reveal" aria-label="At a glance">
+        <div class="trace">
+          <div class="trace__head">
+            <span>GET /profile/aditya-mitra</span>
+            <span class="ok">200 OK</span>
+          </div>
+          <ol class="trace__spans">
+            <li><span class="k">role</span><span class="v">Backend Developer</span><span class="bar" style="--w:100%"></span></li>
+            <li><span class="k">domain</span><span class="v">Fintech · Wholesale banking</span><span class="bar" style="--w:82%"></span></li>
+            <li><span class="k">stack</span><span class="v">Java · Spring Boot · Kafka · Redis · Oracle</span><span class="bar" style="--w:68%"></span></li>
+            <li><span class="k">observability</span><span class="v">Grafana · Jaeger · ELK</span><span class="bar" style="--w:54%"></span></li>
+            <li><span class="k">education</span><span class="v">B.Tech CSE, VIT Vellore ’24 · CGPA 8.72</span><span class="bar" style="--w:40%"></span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section wrap" id="about">
+      <div class="section__label"><span>01</span> About</div>
+      <div class="about">
+        <p class="about__big reveal">
+          I like thinking in systems: breaking complex problems into clean, resilient services
+          and making sure you can <em>see</em> what they’re doing in production.
+        </p>
+        <dl class="stats reveal">
+          <div><dt>30+</dt><dd>REST APIs shipped for the FirstX.CEL corporate dashboard</dd></div>
+          <div><dt>10×</dt><dd>increase in user adoption of the dashboard</dd></div>
+          <div><dt>60%</dt><dd>faster incident resolution after my SOPs and support training</dd></div>
+          <div><dt>20+</dt><dd>high-severity outages resolved with no customer data lost</dd></div>
+        </dl>
+        <div class="about__cols reveal">
+          <div>
+            <h3>What I focus on</h3>
+            <ul class="ticks">
+              <li>Microservice architecture with Java and Spring Boot</li>
+              <li>Event-driven systems with Kafka and Redis</li>
+              <li>Observability with Grafana, Jaeger and ELK</li>
+              <li>Containers and CI/CD with Docker and Kubernetes</li>
+              <li>Zero-downtime schema changes with Liquibase</li>
+            </ul>
+          </div>
+          <div>
+            <h3>How I work</h3>
+            <p>
+              At IDFC FIRST Bank I work on the wholesale banking platform that corporates use to
+              see their cashflow, assets and liabilities in real time, where reliability isn’t optional.
+              I write the docs so others can own what I build. I use generative AI to explore system
+              designs and move faster, without lowering the bar on code quality.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section wrap" id="work">
+      <div class="section__label"><span>02</span> Experience</div>
+
+      <ol class="timeline">
+        <li class="job reveal">
+          <div class="job__meta">
+            <span class="job__when">Jul 2024 — Present</span>
+            <span class="job__where">Bengaluru</span>
+          </div>
+          <div class="job__body">
+            <h3>Backend Developer <span class="at">@ IDFC FIRST Bank</span></h3>
+            <p class="job__sub">FirstX.CEL: IDFC FIRST’s flagship wholesale banking platform</p>
+            <ul>
+              <li>Built and shipped 30+ REST APIs for the FirstX.CEL dashboard, letting corporate clients self-serve real-time cashflow and asset/liability views. Adoption grew 10×.</li>
+              <li>Built the Collections Utility (UPI &amp; NACH) end to end, a first-of-its-kind feature that lets corporates collect recurring payments such as EMIs directly through the platform.</li>
+              <li>Containerised Spring Boot services with Docker and automated releases with CI/CD pipelines, removing 5+ manual deployment steps.</li>
+              <li>Resolved 20+ high-severity production outages across interdependent applications, restoring service with no customer data lost.</li>
+              <li>Wrote 10+ feature documents and SOPs and trained the production support team, cutting incident resolution time by 60% and developer escalations by 40%.</li>
+              <li>Was the single point of contact for the Wholesale &amp; Commercial Banking department’s .com → .bank.in domain migration.</li>
+              <li>Work in an 8–10 engineer Agile squad and drive technical initiatives across 60+ developers.</li>
+            </ul>
+            <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>Redis</li><li>OracleDB</li><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Grafana</li><li>Jaeger</li><li>ELK</li></ul>
+          </div>
+        </li>
+
+        <li class="job reveal">
+          <div class="job__meta">
+            <span class="job__when">Jan 2024 — Jun 2024</span>
+            <span class="job__where">Navi Mumbai</span>
+          </div>
+          <div class="job__body">
+            <h3>Application Engineer Intern <span class="at">@ IDFC FIRST Bank</span></h3>
+            <ul>
+              <li>Built internal CRUD REST APIs in Spring Boot that gave client-support workflows the structured data they needed to automate manual processes.</li>
+              <li>Wrote 30+ production-safe Liquibase migration scripts across 10 deployments with zero downtime.</li>
+              <li>Helped set up the deployment pipeline, the groundwork for owning CI/CD in my full-time role.</li>
+            </ul>
+            <ul class="tags"><li>Java</li><li>Spring Boot</li><li>OracleDB</li><li>Liquibase</li><li>CI/CD</li></ul>
+          </div>
+        </li>
+
+        <li class="job reveal">
+          <div class="job__meta">
+            <span class="job__when">Dec 2022 — Apr 2023</span>
+            <span class="job__where">Pune</span>
+          </div>
+          <div class="job__body">
+            <h3>Backend Intern <span class="at">@ SoilSens</span></h3>
+            <ul>
+              <li>Built backend features that integrated 6+ APIs for an IoT product giving 100+ farmers critical soil data.</li>
+            </ul>
+            <ul class="tags"><li>Node.js</li><li>MongoDB</li></ul>
+          </div>
+        </li>
+
+        <li class="job reveal">
+          <div class="job__meta">
+            <span class="job__when">Jan 2021 — Jan 2024</span>
+            <span class="job__where">Vellore</span>
+          </div>
+          <div class="job__body">
+            <h3>Growth Lead <span class="at">@ Google Developer Student Clubs VIT</span></h3>
+            <ul>
+              <li>Led marketing and event operations, organising 3 hackathons and 20+ workshops on Google Cloud, ML and web development that reached thousands of students.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="job reveal">
+          <div class="job__meta">
+            <span class="job__when">Aug 2021 — Mar 2022</span>
+            <span class="job__where">Bengaluru</span>
+          </div>
+          <div class="job__body">
+            <h3>Marketing Intern <span class="at">@ Slang Labs</span></h3>
+            <ul>
+              <li>Created content and ran social media on AI, ML and NLP.</li>
+              <li>Owned Slang’s official newsletter and grew it to a 20% open rate.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section wrap" id="projects">
+      <div class="section__label"><span>03</span> Selected projects</div>
+      <div class="cards">
+        <a class="card reveal" href="https://github.com/whoisaditya/golang-task-management-system" target="_blank" rel="noopener">
+          <div class="card__top"><span class="card__kind">Service</span><span class="arrow" aria-hidden="true">↗</span></div>
+          <h3>Task Management System</h3>
+          <p>A containerised task service with user authentication, authorisation and access control, so users can create and manage tasks securely.</p>
+          <ul class="tags"><li>Go</li><li>Gin</li><li>GORM</li><li>Postgres</li><li>Docker</li></ul>
+        </a>
+        <a class="card reveal" href="https://github.com/whoisaditya/nova-verba-backend" target="_blank" rel="noopener">
+          <div class="card__top"><span class="card__kind">API</span><span class="arrow" aria-hidden="true">↗</span></div>
+          <h3>Nova Verba — Backend</h3>
+          <p>A REST API for an app that recommends a new English word to users every day.</p>
+          <ul class="tags"><li>Node.js</li><li>Firebase</li><li>MongoDB</li></ul>
+        </a>
+        <a class="card reveal" href="https://github.com/whoisaditya/Links" target="_blank" rel="noopener">
+          <div class="card__top"><span class="card__kind">Platform</span><span class="arrow" aria-hidden="true">↗</span></div>
+          <h3>CodeChef-VIT Links</h3>
+          <p>A self-hosted Linktree alternative for the CodeChef-VIT chapter, with a custom admin dashboard.</p>
+          <ul class="tags"><li>Node.js</li><li>MongoDB</li></ul>
+        </a>
+        <a class="card reveal" href="https://github.com/whoisaditya/portfolio" target="_blank" rel="noopener">
+          <div class="card__top"><span class="card__kind">Web</span><span class="arrow" aria-hidden="true">↗</span></div>
+          <h3>This site</h3>
+          <p>Hand-written HTML, CSS and a little JavaScript, with no framework or build step. It loads fast and has a dark mode.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+        </a>
+      </div>
+    </section>
+
+    <!-- WRITING -->
+    <section class="section wrap" id="writing">
+      <div class="section__label"><span>04</span> Publications &amp; writing</div>
+      <ul class="pubs">
+        <li class="reveal"><div class="row">
+          <span class="pubs__type">Paper</span>
+          <span class="pubs__title">Leveraging BBTS and NFTs for Ethical Ticketing in Live Events</span>
+        </div></li>
+        <li class="reveal"><div class="row">
+          <span class="pubs__type">Paper</span>
+          <span class="pubs__title">Parallelization of Face Detection using OpenMP</span>
+        </div></li>
+        <li class="reveal">
+          <a class="row" href="https://mitraaditya1357.medium.com/" target="_blank" rel="noopener">
+            <span class="pubs__type">Blog</span>
+            <span class="pubs__title">Articles on Medium</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SKILLS + EDUCATION -->
+    <section class="section wrap" id="skills">
+      <div class="section__label"><span>05</span> Toolkit &amp; background</div>
+      <div class="grid2">
+        <div class="reveal">
+          <dl class="stack">
+            <dt>Languages</dt><dd>Java · Go · SQL · Python · Node.js · C++</dd>
+            <dt>Frameworks</dt><dd>Spring Boot · Gin · Express</dd>
+            <dt>Data &amp; messaging</dt><dd>OracleDB · PostgreSQL · MongoDB · Redis · Kafka · Liquibase</dd>
+            <dt>Infra &amp; ops</dt><dd>Docker · Kubernetes · CI/CD · AWS (S3)</dd>
+            <dt>Observability</dt><dd>Grafana · Jaeger · Prometheus · ELK (Elasticsearch, Logstash, Kibana)</dd>
+            <dt>Core</dt><dd>System design · Distributed systems · Event-driven architecture · Multithreading &amp; async processing</dd>
+          </dl>
+        </div>
+        <div class="reveal">
+          <div class="edu">
+            <h3>Education</h3>
+            <p><strong>Vellore Institute of Technology</strong><br />B.Tech, Computer Science &amp; Engineering · CGPA 8.72 · 2020 — 2024</p>
+            <p><strong>The Bishop’s School, Pune</strong><br />ISC &amp; ICSE, Science · 2010 — 2020</p>
+          </div>
+          <div class="edu">
+            <h3>Certification</h3>
+            <p><strong>AWS Certified Cloud Practitioner</strong></p>
+          </div>
+          <div class="edu">
+            <h3>Languages</h3>
+            <p>English · Hindi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact wrap" id="contact">
+      <div class="section__label"><span>06</span> Contact</div>
+      <h2 class="contact__title reveal">Building something interesting?<br /><em>Let’s talk.</em></h2>
+      <div class="contact__row reveal">
+        <a class="btn btn--solid btn--lg" href="mailto:mitraaditya1357@gmail.com">mitraaditya1357@gmail.com</a>
+        <button class="btn btn--lg copy" type="button" data-copy="mitraaditya1357@gmail.com">Copy email</button>
+        <a class="btn btn--lg" href="assets/Aditya-Mitra-Resume.pdf" download>Resume (PDF) <span aria-hidden="true">↓</span></a>
+      </div>
+      <ul class="socials reveal">
+        <li><a href="https://www.linkedin.com/in/mitra-aditya/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://github.com/whoisaditya" target="_blank" rel="noopener">GitHub ↗</a></li>
+        <li><a href="https://leetcode.com/mitraaditya1357/" target="_blank" rel="noopener">LeetCode ↗</a></li>
+        <li><a href="https://mitraaditya1357.medium.com/" target="_blank" rel="noopener">Medium ↗</a></li>
+        <li><a href="https://twitter.com/whoisaditya7" target="_blank" rel="noopener">X / Twitter ↗</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© <span id="year">2026</span> Aditya Mitra</span>
+    <span>Bengaluru, India</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
