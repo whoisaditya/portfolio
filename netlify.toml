@@ -1,6 +1,9 @@
+# Static site: no framework. The build step only copies the site files into
+# build/, so this works even if the Netlify dashboard still has the old
+# React settings (command "npm run build", publish "build").
 [build]
-  publish = "."
-  command = ""
+  command = "rm -rf build && mkdir build && cp -R index.html styles.css script.js assets build/"
+  publish = "build"
 
 [[headers]]
   for = "/*"

@@ -13,4 +13,4 @@ Open `index.html` in a browser, or run `python3 -m http.server` in this folder.
 
 ## Deploy
 
-Netlify serves the folder as-is (see `netlify.toml`).
+Netlify copies the site files into `build/` and publishes that (see `netlify.toml`). No dependencies are installed.
